@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Làm đề để mở khóa</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:20px;min-height:100vh;display:flex;font:16px/1.55 system-ui,"Segoe UI",Arial,sans-serif;background:transparent;color:#f8fafc;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+main{margin:auto;width:min(620px,100%);padding:8px 28px 28px;border-radius:24px;background:rgba(18,18,32,.66);border:1px solid rgba(255,255,255,.25)}
+.top{color:#e0e7ff;margin-bottom:16px}
+.q{font-size:19px;font-weight:700;margin-bottom:12px;white-space:pre-line}
+button{display:block;width:100%;text-align:left;margin:10px 0 0;padding:13px 16px;border-radius:14px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:inherit;font:inherit;cursor:pointer}
+button:disabled{cursor:default}button.sel{background:#4f46e5}
+button.ok{background:#14532d;border-color:#4ade80}button.no{background:#7f1d1d;border-color:#f87171}
+button.next{text-align:center;font-weight:700;border:0;background:#6366f1}button.next:disabled{opacity:.45}
+.ctx,.why{white-space:pre-line;color:#cbd5e1;font-size:14px;border-left:3px solid #818cf8;padding-left:12px;margin:10px 0}
+.stmt{margin-top:14px;border-top:1px solid #34344f;padding-top:10px}.pair{display:flex;gap:8px}.pair button{text-align:center}
+.result{font-weight:700;margin-top:10px}
+input{width:100%;padding:12px;border-radius:12px;border:1px solid #6366f1;background:#1c1c2c;color:#fff;font:inherit}
+body{background:linear-gradient(135deg,rgba(49,46,129,.72),rgba(10,10,22,.72),rgba(131,24,67,.62))}
+main{background:rgba(18,18,32,.72);border-radius:28px;padding:28px;box-shadow:0 24px 70px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.2)}
+.head{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.icon{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;font-size:22px;background:linear-gradient(135deg,#6366f1,#ec4899)}
+.title{font-weight:700;font-size:17px}.top{margin:0;font-size:13px;color:#c7d2fe}
+.bar{height:8px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden;margin-bottom:22px}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#6366f1,#ec4899);transition:width .4s}
+button.next{background:linear-gradient(90deg,#6366f1,#ec4899)}
+#sticky{position:sticky;top:0;z-index:1;background:#191928;margin:0 -12px 8px;padding:12px 12px 1px;border-radius:16px}
+.item{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2)}
+h3{margin:18px 0 0;color:#c7d2fe}.report{margin-top:24px;scroll-margin-top:120px}.total{font-size:28px;font-weight:700;text-align:center;padding:14px;border-radius:14px;background:linear-gradient(90deg,#6366f1,#ec4899)}
+table{width:100%;border-collapse:collapse;margin-top:10px}td{padding:8px 4px;border-bottom:1px solid rgba(255,255,255,.18)}td+td{text-align:right;font-weight:700}
+.top input{display:inline-block;width:64px;padding:2px 6px;margin:0 2px;border-radius:8px;border:1px solid #818cf8;background:#1c1c2c;color:#fff;font:inherit;font-weight:700;text-align:center}
+</style></head><body><main><div id="sticky"><div class="head"><div class="icon">🔒</div><div><div class="title">Trả lời để lướt web tiếp</div><div class="top"></div></div></div><div class="bar"><div class="fill"></div></div></div><div id="box"></div></main>
+<script src="exam.js"></script><script src="card.js"></script><script src="lock.js"></script></body></html>

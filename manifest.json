@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Làm đề Sử mới được lướt web",
+  "version": "2.5",
+  "description": "Trả lời đúng câu hỏi Lịch sử để mở khóa web.",
+  "permissions": [
+    "storage"
+  ],
+  "options_page": "options.html",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "lock.html"
+      ],
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ]
+    }
+  ]
+}
