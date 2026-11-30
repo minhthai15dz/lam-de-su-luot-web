@@ -7,7 +7,7 @@ Extension Chrome giúp ôn thi Lịch sử: mọi trang web (http/https) bị ph
 - Chấm điểm theo thang thi tốt nghiệp THPT: trắc nghiệm và trả lời ngắn 0,25đ/câu; đúng/sai đúng 1 ý 0,1đ, 2 ý 0,25đ, 3 ý 0,5đ, 4 ý 1đ.
 - Mỗi câu làm xong đều có lời giải. Bài đang làm được lưu lại, tải lại trang không mất.
 - Mọi dữ liệu chỉ lưu trên máy bạn (`chrome.storage.local`), extension không gửi gì ra ngoài.
-
+CÁC BẠN NÊN DÙNG NÊN DÙNG ĐỀ TỪ https://thuvienhoclieu.com ĐỂ TẢI ĐỀ LÊN THÌ SẼ OK HƠN VÌ TRONG ĐẤY ĐÃ CÓ ĐÁP ÁN Ở BÊN DƯỚI HOẶC TÙY CÁC BẠN.
 ## Cài đặt
 
 1. Bấm **Code → Download ZIP** (hoặc tải ở mục **Releases**) rồi giải nén.
